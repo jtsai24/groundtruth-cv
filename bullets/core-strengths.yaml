@@ -1,0 +1,28 @@
+# bullets/core-strengths.yaml
+# Fixed capability statements, no variant lengths — see README.md/CLAUDE.md.
+# A recipe selects/orders a subset via `core_strengths.order: [id, ...]`.
+
+- id: strength-a
+  tags: [example-tag-a]
+  label: "Lorem Ipsum Dolor"
+  text: "Sit amet consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore."
+
+- id: strength-b
+  tags: [example-tag-b]
+  label: "Ut Labore Et Dolore"
+  text: "Magna aliqua ut enim ad minim veniam, quis nostrud exercitation ullamco laboris."
+
+- id: strength-c
+  tags: [example-tag-c]
+  label: "Laboris Nisi Aliquip"
+  text: "Ex ea commodo consequat, duis aute irure dolor in reprehenderit in voluptate."
+
+- id: strength-d
+  tags: [example-tag-d]
+  label: "Voluptate Velit Esse"
+  text: "Cillum dolore eu fugiat nulla pariatur, excepteur sint occaecat cupidatat non proident."
+
+- id: strength-e
+  tags: [example-tag-e]
+  label: "Non Proident Sunt"
+  text: "In culpa qui officia deserunt mollit anim id est laborum, sed ut perspiciatis unde."

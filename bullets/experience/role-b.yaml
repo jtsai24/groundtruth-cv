@@ -1,0 +1,118 @@
+# bullets/experience/role-b.yaml
+#
+# Referenced from a recipe like:
+#   experience:
+#     - source: bullets/experience/role-b.yaml
+#       section_order: [section-d, section-b, section-c, section-a]
+#       bullets:
+#         - {id: role-b-bullet-9, variant: full}
+#         - {id: role-b-bullet-1, variant: full}
+#         ...
+
+entry:
+  title: "Consectetur Adipiscing Elit"
+  dates: "20XX – Present"
+  subtitle: >
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit — sed do
+    eiusmod tempor incididunt ut labore et dolore magna aliqua, ut enim ad
+    minim veniam quis nostrud exercitation.
+  sections:
+    section-a: "Lorem Ipsum Section"
+    section-b: "Dolor Sit Section"
+    section-c: "Amet Consectetur Section"
+    section-d: "Adipiscing Elit Section"
+
+bullets:
+  # --- Lorem Ipsum Section ---
+  - id: role-b-bullet-1
+    tags: [example-tag-a]
+    section: section-a
+    variants:
+      full: >
+        Lorem ipsum dolor sit amet: Consectetur adipiscing elit sed do
+        eiusmod tempor incididunt ut labore et dolore magna aliqua ut enim.
+      medium: >
+        Ad minim veniam quis nostrud exercitation ullamco laboris nisi.
+
+  - id: role-b-bullet-2
+    tags: [example-tag-b]
+    section: section-a
+    variants:
+      full: >
+        Ut aliquip ex ea commodo: Consequat duis aute irure dolor in
+        reprehenderit in voluptate velit esse cillum dolore eu fugiat.
+
+  # --- Dolor Sit Section ---
+  - id: role-b-bullet-3
+    tags: [example-tag-c]
+    section: section-b
+    variants:
+      full: >
+        Nulla pariatur excepteur: Sint occaecat cupidatat non proident sunt
+        in culpa qui officia deserunt mollit anim id est laborum.
+
+  - id: role-b-bullet-4
+    tags: [example-tag-d]
+    section: section-b
+    variants:
+      full: >
+        Sed ut perspiciatis: Unde omnis iste natus error sit voluptatem
+        accusantium doloremque laudantium totam rem aperiam eaque ipsa.
+
+  - id: role-b-bullet-5
+    tags: [example-tag-e]
+    section: section-b
+    variants:
+      full: >
+        Quae ab illo inventore: Veritatis et quasi architecto beatae vitae
+        dicta sunt explicabo nemo enim ipsam voluptatem quia voluptas.
+
+  - id: role-b-bullet-6
+    tags: [example-tag-f]
+    section: section-b
+    variants:
+      full: >
+        Sit aspernatur aut odit: Aut fugit sed quia consequuntur magni
+        dolores eos qui ratione voluptatem sequi nesciunt neque porro.
+
+  # --- Amet Consectetur Section ---
+  - id: role-b-bullet-7
+    tags: [example-tag-g]
+    section: section-c
+    variants:
+      full: >
+        Quisquam est qui dolorem: Ipsum quia dolor sit amet consectetur
+        adipisci velit sed quia non numquam eius modi tempora incidunt.
+
+  - id: role-b-bullet-8
+    tags: [example-tag-h]
+    section: section-c
+    variants:
+      full: >
+        Ut labore et dolore: Magnam aliquam quaerat voluptatem ut enim ad
+        minima veniam quis nostrum exercitationem ullam corporis suscipit.
+
+  # --- Adipiscing Elit Section ---
+  - id: role-b-bullet-9
+    tags: [example-tag-i]
+    section: section-d
+    variants:
+      full: >
+        Laboriosam nisi ut aliquid: Ex ea commodi consequatur quis autem vel
+        eum iure reprehenderit qui in ea voluptate velit esse quam nihil.
+
+  - id: role-b-bullet-10
+    tags: [example-tag-j]
+    section: section-d
+    variants:
+      full: >
+        Molestiae consequatur: Vel illum qui dolorem eum fugiat quo voluptas
+        nulla pariatur at vero eos et accusamus et iusto odio dignissimos.
+
+  - id: role-b-bullet-11
+    tags: [example-tag-k]
+    section: section-d
+    variants:
+      full: >
+        Similique sunt in culpa: Qui officia deserunt mollitia animi id est
+        laborum et dolorum fuga et harum quidem rerum facilis est expedita.

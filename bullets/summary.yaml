@@ -1,0 +1,22 @@
+# bullets/summary.yaml
+# Labeled summary paragraph variants. A recipe references one by `id`
+# under `summary: <id>`. No variant lengths here (full paragraphs only) —
+# add a `short` field later if a one-line summary is ever needed.
+
+- id: summary-a
+  tags: [example-tag-a, example-tag-b]
+  text: >
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod
+    tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
+    veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
+    commodo consequat. Duis aute irure dolor in reprehenderit in voluptate
+    velit esse cillum dolore eu fugiat nulla pariatur.
+
+- id: summary-b
+  tags: [example-tag-c, example-tag-d]
+  text: >
+    Excepteur sint occaecat cupidatat non proident, sunt in culpa qui
+    officia deserunt mollit anim id est laborum. Sed ut perspiciatis unde
+    omnis iste natus error sit voluptatem accusantium doloremque laudantium,
+    totam rem aperiam eaque ipsa quae ab illo inventore veritatis et quasi
+    architecto beatae vitae dicta sunt explicabo.

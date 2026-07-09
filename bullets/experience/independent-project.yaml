@@ -1,0 +1,85 @@
+# bullets/experience/independent-project.yaml
+#
+# Referenced from a recipe like:
+#   experience:
+#     - source: bullets/experience/independent-project.yaml
+#       subtitle: title-a
+#       bullets:
+#         - {id: proj-bullet-condensed-1, variant: full}
+#         - {id: proj-bullet-shared, variant: full}
+#         ...
+
+entry:
+  title: "Lorem Ipsum Dolor Sit Amet Project"
+  dates: "20XX – Present"
+  link: "https://github.com/example/example-repo"
+  subtitles:
+    - id: title-a
+      text: >
+        Lorem ipsum dolor sit amet consectetur adipiscing elit. Sed do
+        eiusmod tempor incididunt ut labore et dolore magna aliqua ut enim
+        ad minim veniam.
+    - id: title-b
+      text: >
+        Quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
+        commodo consequat duis aute irure dolor.
+
+bullets:
+  # --- full detail, used for title-a framing ---
+  - id: proj-bullet-1
+    tags: [example-tag-a]
+    variants:
+      full: >
+        In reprehenderit in voluptate velit esse cillum dolore eu fugiat
+        nulla pariatur excepteur sint occaecat cupidatat non proident.
+
+  - id: proj-bullet-2
+    tags: [example-tag-b]
+    variants:
+      full: >
+        Sunt in culpa qui officia deserunt mollit anim id est laborum sed ut
+        perspiciatis unde omnis iste natus error sit voluptatem.
+
+  - id: proj-bullet-3
+    tags: [example-tag-c]
+    variants:
+      full: >
+        Accusantium doloremque laudantium totam rem aperiam eaque ipsa quae
+        ab illo inventore veritatis et quasi architecto beatae vitae.
+
+  - id: proj-bullet-4
+    tags: [example-tag-d]
+    variants:
+      full: >
+        Dicta sunt explicabo nemo enim ipsam voluptatem quia voluptas sit
+        aspernatur aut odit aut fugit sed quia consequuntur magni dolores.
+
+  # --- condensed pair, used for title-b framing ---
+  - id: proj-bullet-condensed-1
+    tags: [example-tag-a, condensed]
+    variants:
+      full: >
+        Eos qui ratione voluptatem sequi nesciunt neque porro quisquam est
+        qui dolorem ipsum quia dolor sit amet consectetur adipisci velit.
+
+  - id: proj-bullet-condensed-2
+    tags: [example-tag-b, condensed]
+    variants:
+      full: >
+        Sed quia non numquam eius modi tempora incidunt ut labore et dolore
+        magnam aliquam quaerat voluptatem ut enim ad minima veniam.
+
+  - id: proj-bullet-condensed-neutral
+    tags: [example-tag-c, condensed]
+    variants:
+      full: >
+        Quis nostrum exercitationem ullam corporis suscipit laboriosam nisi
+        ut aliquid ex ea commodi consequatur quis autem vel eum iure.
+
+  # --- shared by both framings ---
+  - id: proj-bullet-shared
+    tags: [example-tag-d, tooling]
+    variants:
+      full: >
+        Reprehenderit qui in ea voluptate velit esse quam nihil molestiae
+        consequatur vel illum qui dolorem eum fugiat quo voluptas nulla.

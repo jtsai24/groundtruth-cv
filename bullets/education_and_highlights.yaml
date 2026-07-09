@@ -1,0 +1,28 @@
+# bullets/education_and_highlights.yaml
+#
+# Referenced from a recipe like:
+#   education: {}                        # always rendered in full, file order — no selection
+#   highlights:
+#     order: [highlight-a, highlight-b]   # opt-in: omit the field/ids to exclude
+
+education:
+  - id: edu-a
+    degree: "Lorem Ipsum, Dolor Sit Amet"
+    institution: "Consectetur Adipiscing University"
+    dates: "20XX – 20XX"
+
+  - id: edu-b
+    degree: "Sed Do Eiusmod, Tempor Incididunt"
+    institution: "Ut Labore Institute"
+    dates: "20XX – 20XX"
+
+highlights:
+  - id: highlight-a
+    tags: [example-tag-a]
+    text: >
+      Et dolore magna aliqua ut enim ad minim veniam, quis nostrud
+      exercitation ullamco laboris nisi ut aliquip.
+
+  - id: highlight-b
+    tags: [example-tag-b]
+    text: "Ex ea commodo consequat duis aute irure dolor."

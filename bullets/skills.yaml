@@ -1,0 +1,54 @@
+# bullets/skills.yaml
+# Fixed skill-category lists, no variant lengths — same pattern as
+# core-strengths.yaml. A recipe selects/orders a subset of categories by id,
+# e.g.:
+#
+#   skills:
+#     order: [skills-a, skills-b, skills-c]
+#
+# Only the listed category ids are rendered, in the order given. Omitting a
+# category id here excludes it from that recipe's output entirely.
+
+- id: skills-a
+  label: "Lorem Ipsum"
+  items:
+    - "Dolor sit amet"
+    - "Consectetur adipiscing"
+    - "Elit sed do"
+    - "Eiusmod tempor"
+
+- id: skills-b
+  label: "Incididunt Ut Labore"
+  items:
+    - "Et dolore magna"
+    - "Aliqua ut enim"
+    - "Ad minim veniam"
+
+- id: skills-c
+  label: "Quis Nostrud Exercitation"
+  items:
+    - "Ullamco laboris"
+    - "Nisi ut aliquip"
+    - "Ex ea commodo"
+
+- id: skills-d
+  label: "Consequat Duis Aute"
+  items:
+    - "Irure dolor"
+    - "In reprehenderit"
+    - "In voluptate velit"
+    - "Esse cillum dolore"
+
+- id: skills-e
+  label: "Eu Fugiat Nulla"
+  items:
+    - "Pariatur excepteur"
+    - "Sint occaecat"
+    - "Cupidatat non proident"
+
+- id: skills-f
+  label: "Sunt In Culpa"
+  items:
+    - "Qui officia deserunt"
+    - "Mollit anim"
+    - "Id est laborum"

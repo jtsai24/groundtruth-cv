@@ -1,0 +1,67 @@
+# recipes/generic.yaml
+#
+# Baseline "everything" recipe — resolves to master.yaml. Demonstrates every
+# recipe mechanic: header/summary/core-strengths/skills selection, an
+# experience source with subtitles (independent-project.yaml), an experience
+# source with sectioned bullets (role-b.yaml), a plain unsectioned experience
+# source (role-a.yaml), and opt-in highlights.
+#
+# Section order: header, summary, core strengths, skills, independent
+# project, role-b, role-a, education, highlights.
+
+header:
+  title: title-a
+
+summary: summary-a
+
+core_strengths:
+  order:
+    - strength-a
+    - strength-b
+    - strength-c
+    - strength-d
+
+skills:
+  order:
+    - skills-a
+    - skills-b
+    - skills-c
+    - skills-d
+    - skills-e
+
+experience:
+  - source: bullets/experience/independent-project.yaml
+    subtitle: title-a
+    bullets:
+      - {id: proj-bullet-condensed-1, variant: full}
+      - {id: proj-bullet-condensed-2, variant: full}
+      - {id: proj-bullet-shared, variant: full}
+
+  - source: bullets/experience/role-b.yaml
+    section_order:
+      - section-d
+      - section-b
+      - section-c
+      - section-a
+    bullets:
+      - {id: role-b-bullet-9, variant: full}
+      - {id: role-b-bullet-10, variant: full}
+      - {id: role-b-bullet-11, variant: full}
+      - {id: role-b-bullet-3, variant: full}
+      - {id: role-b-bullet-4, variant: full}
+      - {id: role-b-bullet-5, variant: full}
+      - {id: role-b-bullet-6, variant: full}
+      - {id: role-b-bullet-7, variant: full}
+      - {id: role-b-bullet-8, variant: full}
+      - {id: role-b-bullet-1, variant: full}
+      - {id: role-b-bullet-2, variant: full}
+
+  - source: bullets/experience/role-a.yaml
+    bullets:
+      - {id: role-a-bullet-1, variant: full}
+      - {id: role-a-bullet-2, variant: full}
+
+highlights:
+  order:
+    - highlight-a
+    - highlight-b

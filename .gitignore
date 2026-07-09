@@ -1,0 +1,6 @@
+output/*
+!output/generic.docx
+!output/generic.pdf
+.DS_Store
+node_modules/
+.claude/settings.local.json

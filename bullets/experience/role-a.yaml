@@ -1,0 +1,27 @@
+# bullets/experience/role-a.yaml
+#
+# Referenced from a recipe like:
+#   experience:
+#     - source: bullets/experience/role-a.yaml
+#       bullets:
+#         - {id: role-a-bullet-1, variant: full}
+#         - {id: role-a-bullet-2, variant: full}
+
+entry:
+  title: "Lorem Ipsum Dolor Sit Amet"
+  dates: "20XX – 20XX"
+
+bullets:
+  - id: role-a-bullet-1
+    tags: [example-tag-a]
+    variants:
+      full: >
+        Lorem ipsum: Dolor sit amet consectetur adipiscing elit, sed do
+        eiusmod tempor incididunt ut labore et dolore magna aliqua.
+
+  - id: role-a-bullet-2
+    tags: [example-tag-b]
+    variants:
+      full: >
+        Ut enim: Ad minim veniam quis nostrud exercitation ullamco laboris
+        nisi ut aliquip ex ea commodo consequat.

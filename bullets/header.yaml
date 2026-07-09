@@ -1,0 +1,10 @@
+name: "Lorem Ipsum"
+location: "Dolor Sit, AM"
+email: "lorem.ipsum@example.com"
+linkedin: "linkedin.com/in/lorem-ipsum-example"
+
+titles:
+  - id: title-a
+    text: "Lorem Ipsum Dolor | Sit Amet Consectetur Adipiscing"
+  - id: title-b
+    text: "Elit Sed Do Eiusmod | Tempor Incididunt Ut Labore"
