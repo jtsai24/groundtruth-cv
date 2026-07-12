@@ -1,15 +1,26 @@
 # bullets/education_and_highlights.yaml
 #
 # Referenced from a recipe like:
-#   education: {}                        # always rendered in full, file order — no selection
+#   education:
+#     variant_overrides: {edu-a: no-context}   # optional: swap an entry's
+#                                               # `degree` text for one of its
+#                                               # `variants`. Omit entirely to
+#                                               # get every entry's default
+#                                               # `degree` text, in file order
+#                                               # — entries themselves are
+#                                               # never selected/excluded,
+#                                               # only their degree text can
+#                                               # be swapped.
 #   highlights:
 #     order: [highlight-a, highlight-b]   # opt-in: omit the field/ids to exclude
 
 education:
   - id: edu-a
-    degree: "Lorem Ipsum, Dolor Sit Amet"
+    degree: "Lorem Ipsum, Dolor Sit Amet (transitioned from Consectetur)"
     institution: "Consectetur Adipiscing University"
     dates: "20XX – 20XX"
+    variants:
+      no-context: "Lorem Ipsum, Dolor Sit Amet"
 
   - id: edu-b
     degree: "Sed Do Eiusmod, Tempor Incididunt"

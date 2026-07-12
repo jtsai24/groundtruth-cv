@@ -1,0 +1,40 @@
+# bullets/experience/groundtruth-cv.yaml
+#
+# Referenced from a recipe like:
+#   experience:
+#     - source: bullets/experience/groundtruth-cv.yaml
+#       bullets:
+#         - {id: ai-resume-governance-model, variant: full}
+#         - {id: yaml-content-pipeline-tooling, variant: full}
+
+entry:
+  title: "Independent Developer Tooling Project — Resume-as-Code"
+  dates: "Jul 2026 – Present"
+  link: "https://github.com/jtsai24/groundtruth-cv"
+  subtitle: >
+    Resume tailoring accelerated by an AI coding agent, constrained by an
+    explicit operating contract to only select from human-approved content
+    — never invent or embellish a claim.
+
+bullets:
+  - id: ai-resume-governance-model
+    tags: [ai-ml, agentic-tooling, governance]
+    variants:
+      full: >
+        Designed a two-phase governance model to let an AI agent accelerate
+        resume tailoring without risking silent hallucination or
+        embellishment: an AI-assisted capture phase requiring
+        sentence-by-sentence human approval before any content is finalized,
+        and a strictly selection-only customization phase enforced by an
+        explicit operating contract (CLAUDE.md) that treats AI-invented
+        content as a hard failure.
+
+  - id: yaml-content-pipeline-tooling
+    tags: [yaml, nodejs, tooling, claude-code]
+    variants:
+      full: >
+        Built the system end-to-end on a YAML-based content/schema model,
+        using Claude Code as the primary development and drafting partner,
+        Node.js to resolve YAML into rendered DOCX, LibreOffice/poppler for
+        automated PDF and per-page PNG generation, and Notion to mirror
+        design documentation for sharing outside the local workspace.

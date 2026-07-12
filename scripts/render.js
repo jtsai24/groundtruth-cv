@@ -131,8 +131,16 @@ const experienceResolved = (recipe.experience || []).map((exp) => {
   };
 });
 
-// ---- education (unconditional, full, file order) + highlights (opt-in) ----
-const educationResolved = eduHighlights.education || [];
+// ---- education (unconditional, full, file order; degree text optionally
+// overridden per recipe via education.variant_overrides) + highlights (opt-in) ----
+const eduOverrides = recipe.education?.variant_overrides || {};
+const educationResolved = (eduHighlights.education || []).map((edu) => {
+  const variantKey = eduOverrides[edu.id];
+  if (!variantKey) return edu;
+  const variantText = edu.variants && edu.variants[variantKey];
+  if (!variantText) fail(`education.variant_overrides: variant '${variantKey}' not found for ${edu.id}`);
+  return { ...edu, degree: variantText };
+});
 const highlightOrder = recipe.highlights?.order || [];
 const highlightsResolved = highlightOrder.map((id) => {
   const e = eduHighlights.highlights.find((h) => h.id === id);

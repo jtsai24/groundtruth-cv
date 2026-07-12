@@ -10,7 +10,7 @@ YAML/Markdown here, then render.
 groundtruth-cv/
 ├── CLAUDE.md               ← Claude Code instructions (auto-loaded), points back to this file
 ├── README.md               ← this file: schema conventions + naming conventions
-├── master.yaml             ← fully-assembled "everything" resume, output of the generic recipe
+├── master.yaml             ← fully-assembled "everything" resume, output of a generic recipe
 ├── stories/                ← raw material: full, messy, uncompressed accomplishment write-ups
 ├── bullets/                ← distilled resume content, tagged, in full/medium/short variants
 │   ├── header.yaml         ← name/contact (invariant) + labeled title-line variants
@@ -19,12 +19,32 @@ groundtruth-cv/
 │   ├── core-strengths.yaml
 │   ├── skills.yaml
 │   └── education_and_highlights.yaml
-├── recipes/                ← one file per job application (or a generic baseline)
-│   └── generic.yaml
-└── output/                 ← generated docx/pdf, gitignored/disposable — except
+├── recipes/
+│   ├── generic/            ← reusable baseline profiles, not tied to one application
+│   │   └── generic.yaml
+│   └── application-history/ ← one recipe per (placeholder) job application, dated + kept forever
+│       └── 2026-01-15-example-co-example-role.yaml
+├── scripts/                ← render.js (yaml → docx) + render-pdf.js (docx → pdf/png)
+└── output/                 ← generated docx/pdf/png, gitignored/disposable — except
                                generic.docx/generic.pdf, which are checked in as
                                a sample of the generic recipe's output
 ```
+
+## Rendering
+
+Two separate steps — resolve the recipe into a docx, then convert that docx
+for visual review:
+
+```
+node scripts/render.js recipes/<name>.yaml     # → output/<name>.docx
+node scripts/render-pdf.js <name>               # → output/<name>.pdf + output/<name>-page-N.png
+```
+
+`render-pdf.js` shells out to LibreOffice (`soffice`) for the PDF conversion
+and poppler (`pdftoppm`) for the per-page PNGs — install both once via
+`brew install --cask libreoffice` and `brew install poppler`. The PNGs exist
+so the rendered layout can be reviewed inline (e.g. in an editor/chat) without
+opening the PDF separately.
 
 ## Key concepts
 
@@ -61,8 +81,11 @@ groundtruth-cv/
   independently of which summary/title is chosen.
 - **Education & highlights** (`bullets/education_and_highlights.yaml`) —
   two small fixed-fact sections sharing one file:
-  - `education` — a list of `{id, degree, institution, dates}`. Always
-    rendered in full, file order — no recipe selection.
+  - `education` — a list of `{id, degree, institution, dates}`, plus an
+    optional `variants: {key: text}` map per entry. Always rendered in
+    full, file order — entries are never included/excluded by a recipe, but
+    a recipe may swap an entry's `degree` text via
+    `education.variant_overrides: {id: variant_key}`.
   - `highlights` — a list of `{id, tags, text}`, same opt-in pattern as
     `skills`/`core-strengths`: a recipe includes a `highlights.order: [id,
     ...]` list to render specific entries in that order; omitting the field
@@ -82,22 +105,35 @@ groundtruth-cv/
   cover every section among the selected bullets), and `bullets` (a list of
   `{id, variant}`). Dropping a whole section is just a matter of not
   selecting any of its bullets — no separate exclusion mechanism needed.
-- **Recipes** (`recipes/*.yaml`) — thin files that assemble a resume:
+- **Recipes** (`recipes/generic/*.yaml`, `recipes/application-history/*.yaml`)
+  — thin files that assemble a resume:
   - which bullet `id`s to include, and which `variant` length to use for each
   - section order
   - framing controls (e.g. which skill categories or highlight entries to
     include/exclude)
   - **No prose lives in a recipe.** If a recipe needs wording that doesn't
     exist yet, that wording belongs in `bullets/`, not inline in the recipe.
-- **master.yaml** — the resolved output of `recipes/generic.yaml` (everything,
-  full length). A sanity-check reference showing all available content, not
-  hand-edited directly.
+  - `recipes/generic/` — reusable baseline profiles, not tied to a specific
+    (placeholder) application. Not dated — edited in place as the framing
+    evolves.
+  - `recipes/application-history/` — one recipe per (placeholder) job
+    application. Dated and never edited after the fact once submitted; a
+    re-application to the same company later gets a new dated file, not an
+    overwrite.
+- **master.yaml** — the resolved output of a `recipes/generic/*.yaml` baseline
+  (everything, full length). A sanity-check reference showing all available
+  content, not hand-edited directly.
 
 ## Naming conventions
 
 - Bullet ids: kebab-case, stable forever (e.g. `role-b-bullet-9`).
-- Recipe filenames: `<company>-<role-slug>-<yyyy-mm>.yaml` (e.g.
-  `acme-corp-techlead-2026-07.yaml`), or `generic.yaml` for the baseline.
+- Recipe filenames:
+  - `recipes/application-history/<yyyy-mm-dd>-<company>-<role-slug>.yaml`
+    (e.g. `2026-01-15-example-co-example-role.yaml`) — the date is the day
+    the recipe was tailored/submitted, since that's part of the record's
+    real identity (you may apply to the same company again later).
+  - `recipes/generic/<role-slug>.yaml` (e.g. `generic.yaml`) — no date; it's
+    a living baseline, not a point-in-time record.
 - Story filenames: kebab-case matching the accomplishment (e.g.
   `example-story.md`), not required to match a single bullet id 1:1.
 

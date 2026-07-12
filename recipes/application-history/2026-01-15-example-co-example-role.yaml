@@ -1,0 +1,33 @@
+# recipes/application-history/2026-01-15-example-co-example-role.yaml
+#
+# Placeholder example — demonstrates the application-history naming
+# convention (<yyyy-mm-dd>-<company>-<role-slug>.yaml, one dated file per
+# real job application, never edited after submission) and shows a leaner,
+# role-slug-framed selection than the "everything" generic recipe: fewer
+# core strengths/skills categories, a single experience source, no
+# highlights.
+#
+# Section order: header, summary, core strengths, skills, role-a, education.
+
+header:
+  title: title-b
+
+summary: summary-b
+
+core_strengths:
+  order:
+    - strength-b
+    - strength-c
+    - strength-e
+
+skills:
+  order:
+    - skills-b
+    - skills-c
+    - skills-f
+
+experience:
+  - source: bullets/experience/role-a.yaml
+    bullets:
+      - {id: role-a-bullet-1, variant: full}
+      - {id: role-a-bullet-2, variant: full}

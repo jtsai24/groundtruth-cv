@@ -1,13 +1,15 @@
-# recipes/generic.yaml
+# recipes/generic/generic.yaml
 #
 # Baseline "everything" recipe — resolves to master.yaml. Demonstrates every
-# recipe mechanic: header/summary/core-strengths/skills selection, an
-# experience source with subtitles (independent-project.yaml), an experience
-# source with sectioned bullets (role-b.yaml), a plain unsectioned experience
-# source (role-a.yaml), and opt-in highlights.
+# recipe mechanic: header/summary/core-strengths/skills selection, a real
+# (non-placeholder) experience source — this repo's own story-to-bullets
+# example (groundtruth-cv.yaml) — an experience source with subtitles
+# (independent-project.yaml), an experience source with sectioned bullets
+# (role-b.yaml), a plain unsectioned experience source (role-a.yaml), and
+# opt-in highlights.
 #
-# Section order: header, summary, core strengths, skills, independent
-# project, role-b, role-a, education, highlights.
+# Section order: header, summary, core strengths, skills, groundtruth-cv,
+# independent project, role-b, role-a, education, highlights.
 
 header:
   title: title-a
@@ -30,6 +32,11 @@ skills:
     - skills-e
 
 experience:
+  - source: bullets/experience/groundtruth-cv.yaml
+    bullets:
+      - {id: ai-resume-governance-model, variant: full}
+      - {id: yaml-content-pipeline-tooling, variant: full}
+
   - source: bullets/experience/independent-project.yaml
     subtitle: title-a
     bullets:
