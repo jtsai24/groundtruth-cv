@@ -4,12 +4,19 @@ Version-controlled source of truth for resume content. A rendered docx/pdf is a
 **generated, disposable build artifact** — never hand-edited directly. Edit
 YAML/Markdown here, then render.
 
+See [DESIGN_PHILOSOPHY.md](DESIGN_PHILOSOPHY.md) for why this repo constrains
+the AI to *select* pre-approved content rather than *generate* new prose, and
+[PRIOR_ART.md](PRIOR_ART.md) for how this compares to other "resume as code"
+tools.
+
 ## Folder structure
 
 ```
 groundtruth-cv/
 ├── CLAUDE.md               ← Claude Code instructions (auto-loaded), points back to this file
 ├── README.md               ← this file: schema conventions + naming conventions
+├── DESIGN_PHILOSOPHY.md    ← why AI selects/assembles content instead of generating it
+├── PRIOR_ART.md            ← how this compares to other "resume as code" tools
 ├── master.yaml             ← fully-assembled "everything" resume, output of a generic recipe
 ├── stories/                ← raw material: full, messy, uncompressed accomplishment write-ups
 ├── bullets/                ← distilled resume content, tagged, in full/medium/short variants
