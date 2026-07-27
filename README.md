@@ -9,6 +9,10 @@ the AI to *select* pre-approved content rather than *generate* new prose, and
 [PRIOR_ART.md](PRIOR_ART.md) for how this compares to other "resume as code"
 tools.
 
+[![Why groundtruth-cv](https://img.youtube.com/vi/cXd-Zzr9A6s/maxresdefault.jpg)](https://www.youtube.com/watch?v=cXd-Zzr9A6s)
+
+*Why this project is useful — a short explainer video.*
+
 ## Folder structure
 
 ```
