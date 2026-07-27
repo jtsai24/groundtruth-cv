@@ -11,7 +11,7 @@ tools.
 
 [![Why groundtruth-cv](https://img.youtube.com/vi/cXd-Zzr9A6s/maxresdefault.jpg)](https://www.youtube.com/watch?v=cXd-Zzr9A6s)
 
-*Why this project is useful — a short explainer video.*
+▶️ *Click above to watch a short video on why this project is useful.*
 
 ## Folder structure
 
